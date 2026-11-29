@@ -22,11 +22,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="fr" className="h-full antialiased">
       <body className="min-h-full flex flex-col">
-        <MotionProvider><ThemeProvider>
-          <LanguageProvider>
-            {children}
-          </LanguageProvider>
-        </MotionProvider></ThemeProvider>
+        <MotionProvider>
+          <ThemeProvider>
+            <LanguageProvider>
+              {children}
+            </LanguageProvider>
+          </ThemeProvider>
+        </MotionProvider>
       </body>
     </html>
   );
