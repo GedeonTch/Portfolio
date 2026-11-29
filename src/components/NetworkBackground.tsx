@@ -13,9 +13,9 @@ const CAMERA_FOV = 60;
 const CAMERA_Z = 10;
 const Z_SPREAD = 1.5;
 const POINT_ALPHA = 0.42;
-const LINK_ALPHA = 0.18;
+const LINK_ALPHA = 0.24;
 const MIN_LINKS = 1;
-const FORCED_LINK_ALPHA = 0.08;
+const FORCED_LINK_ALPHA = 0.11;
 
 interface PlexusSceneProps {
   accentColor: string;
