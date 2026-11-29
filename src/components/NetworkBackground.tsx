@@ -13,13 +13,13 @@ import * as THREE from 'three';
 import { useTheme } from '@/lib/theme-context';
 
 const MOBILE_BREAKPOINT = 768;
-const NODE_COUNT_DESKTOP = 80;
-const NODE_COUNT_MOBILE = 36;
+const NODE_COUNT_DESKTOP = 56;
+const NODE_COUNT_MOBILE = 24;
 const CAMERA_FOV = 60;
 const CAMERA_Z = 10;
 const Z_SPREAD = 1.5;          // profondeur légère des nœuds
-const POINT_ALPHA = 0.72;      // nœuds bien lisibles par contraste avec le fond
-const LINK_ALPHA = 0.42;
+const POINT_ALPHA = 0.42;      // nœuds bien lisibles par contraste avec le fond
+const LINK_ALPHA = 0.22;
 const MIN_LINKS = 3;           // chaque nœud est relié à au moins 3 voisins (aucun orphelin)
 const FORCED_LINK_ALPHA = 0.18; // liens "de secours" plus discrets que les liens de proximité
 
